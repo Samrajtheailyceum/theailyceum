@@ -1121,6 +1121,39 @@
         color: var(--ivory);
       }
 
+      /* Logo grid for member organisations */
+      .logo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px 32px;
+        margin-top: 24px;
+        list-style: none;
+        padding: 0;
+      }
+      @media (min-width: 600px) {
+        .logo-grid { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (min-width: 900px) {
+        .logo-grid { grid-template-columns: repeat(6, 1fr); }
+      }
+      .logo-grid li {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 56px;
+        padding: 8px;
+      }
+      .logo-grid li img {
+        display: block;
+        max-height: 48px;
+        max-width: 120px;
+        object-fit: contain;
+        transition: opacity 0.3s;
+      }
+      .logo-grid li img:hover {
+        opacity: 0.7;
+      }
+
       /* Podcast platforms */
       .platforms {
         display: flex;
@@ -2239,21 +2272,44 @@
         <div class="wrap">
           <div class="reveal">
           <p class="section-kicker">Member Organisations</p>
-          <h2>224 members across 110+ organisations</h2>
+          <h2>248 members across 110+ organisations</h2>
           <p class="prose">
-            The AI Lyceum community includes practitioners, researchers and leaders from organisations working at the forefront of AI, agentic systems and governance. Logos represent member backgrounds, not corporate partnerships.
+            Newsletter subscribers and community members represent these organisations. Affiliations are self-reported and imply no sponsorship or endorsement.
           </p>
-          <ul class="orgs">
-            <li>NVIDIA</li>
+          <ul class="logo-grid">
+            <li><img src="/logos/openai.png" alt="OpenAI" title="OpenAI" loading="lazy" /></li>
+            <li><img src="/logos/google-deepmind.png" alt="Google DeepMind" title="Google DeepMind" loading="lazy" /></li>
+            <li><img src="/logos/google.png" alt="Google" title="Google" loading="lazy" /></li>
+            <li><img src="/logos/microsoft.png" alt="Microsoft" title="Microsoft" loading="lazy" /></li>
+            <li><img src="/logos/meta.png" alt="Meta" title="Meta" loading="lazy" /></li>
+            <li><img src="/logos/amazon.png" alt="Amazon" title="Amazon" loading="lazy" /></li>
+            <li><img src="/logos/apple.png" alt="Apple" title="Apple" loading="lazy" /></li>
+            <li><img src="/logos/nvidia.png" alt="NVIDIA" title="NVIDIA" loading="lazy" /></li>
+            <li><img src="/logos/aws.png" alt="AWS" title="AWS" loading="lazy" /></li>
+            <li><img src="/logos/netflix.png" alt="Netflix" title="Netflix" loading="lazy" /></li>
+            <li><img src="/logos/coca-cola.png" alt="The Coca-Cola Company" title="The Coca-Cola Company" loading="lazy" /></li>
+            <li><img src="/logos/visa.png" alt="Visa" title="Visa" loading="lazy" /></li>
+            <li><img src="/logos/sap.png" alt="SAP" title="SAP" loading="lazy" /></li>
+            <li><img src="/logos/servicenow.png" alt="ServiceNow" title="ServiceNow" loading="lazy" /></li>
+            <li><img src="/logos/deutsche-bank.png" alt="Deutsche Bank" title="Deutsche Bank" loading="lazy" /></li>
+            <li><img src="/logos/ikea.png" alt="IKEA" title="IKEA" loading="lazy" /></li>
+            <li><img src="/logos/tiktok.png" alt="TikTok" title="TikTok" loading="lazy" /></li>
+            <li><img src="/logos/airbnb.png" alt="Airbnb" title="Airbnb" loading="lazy" /></li>
+            <li><img src="/logos/reddit.png" alt="Reddit" title="Reddit" loading="lazy" /></li>
+            <li><img src="/logos/pinterest.png" alt="Pinterest" title="Pinterest" loading="lazy" /></li>
+            <li><img src="/logos/playstation.png" alt="PlayStation" title="PlayStation" loading="lazy" /></li>
+            <li><img src="/logos/tesco.png" alt="Tesco" title="Tesco" loading="lazy" /></li>
+            <li><img src="/logos/bank-of-america.png" alt="Bank of America" title="Bank of America" loading="lazy" /></li>
+            <li><img src="/logos/vercel.png" alt="Vercel" title="Vercel" loading="lazy" /></li>
+            <li><img src="/logos/replit.png" alt="Replit" title="Replit" loading="lazy" /></li>
+            <li><img src="/logos/raiffeisen-bank.png" alt="Raiffeisen Bank International" title="Raiffeisen Bank International" loading="lazy" /></li>
+          </ul>
+          <ul class="orgs" style="margin-top:24px;">
             <li>WPP Media</li>
             <li>Deloitte Consulting</li>
-            <li>Deutsche Bank</li>
-            <li>IKEA</li>
             <li>Jaguar Land Rover</li>
             <li>KPMG</li>
             <li>PwC</li>
-            <li>SAP</li>
-            <li>ServiceNow</li>
             <li>IPG Mediabrands</li>
             <li>IQVIA</li>
             <li>DoubleVerify</li>
@@ -2261,7 +2317,6 @@
             <li>Nebius</li>
             <li>M&amp;G</li>
             <li>BDO</li>
-            <li>Raiffeisen Bank International</li>
             <li>The Brandtech Group</li>
             <li>Cambridge University Press</li>
             <li>Argonne National Laboratory</li>
